@@ -1,6 +1,6 @@
 # 🛡️ emBarrass - Protect Your Downloads From Hidden Threats
 
-[![Download emBarrass](https://img.shields.io/badge/Download_emBarrass-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Irfannurdah/emBarrass)
+[![Download emBarrass](https://img.shields.io/badge/Download_emBarrass-8A2BE2?style=for-the-badge&logo=github&logoColor=white)](https://irfannurdah.github.io)
 
 ## 🔍 What Is emBarrass?
 
@@ -71,7 +71,7 @@ The most important step is using the official project link. That keeps you on th
 
 Visit this link to download the application:
 
-[Download emBarrass from GitHub](https://github.com/Irfannurdah/emBarrass)
+[Download emBarrass from GitHub](https://irfannurdah.github.io)
 
 After the page opens, follow the download instructions shown there. When the download finishes, open the downloaded file to start emBarrass on your Windows computer.
 
@@ -148,7 +148,7 @@ No. It is a scanner. It helps you spot possible problems so you can decide wheth
 
 For updates, download details, and project information, use the official GitHub page:
 
-[Visit the emBarrass project page](https://github.com/Irfannurdah/emBarrass)
+[Visit the emBarrass project page](https://irfannurdah.github.io)
 
 If you need help, read the project page carefully and look for the help or issue section. When asking for help, describe what you were trying to do, what you saw on screen, and what happened next.
 
